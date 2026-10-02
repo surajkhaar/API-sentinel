@@ -337,7 +337,7 @@ Built with FastAPI, React, Tailwind CSS, PostgreSQL, Docker, and deployed on Ren
 
 <div align="center">
 
-**Made with ❤️ by [Your Name](https://github.com/yourusername)**
+**Made with ❤️ by [Surajkhaar](https://github.com/surajkhaar)**
 
 [⭐ Star this repo if you find it useful!](https://github.com/yourusername/api-sentinel/stargazers)
 
